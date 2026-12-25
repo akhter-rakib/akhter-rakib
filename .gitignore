@@ -1,0 +1,11 @@
+# Private working notes: the repository audit lists security findings and
+# candid assessments that should not appear on a public profile repository.
+# Remove this line only if you deliberately want them published.
+analysis/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
