@@ -23,7 +23,7 @@ I design backend systems and lead the teams that build them: Java and Spring Boo
 
 - **Now:** Principal Software Engineer at BJIT. I lead backend engineering teams, turn client requirements into technical architecture, and review code across the backend.
 - **Experience:** 11+ years across enterprise applications, payment-gateway and AWS integrations, hospital automation software and big-data analysis.
-- **Education:** BSc in Computer Science and Engineering, Institute of Science and Technology.
+- **Education:** B.Sc. in Computer Science and Engineering (CSE), Institute of Science and Technology.
 - **Based in:** Dhaka, Bangladesh.
 
 ## Professional Experience
